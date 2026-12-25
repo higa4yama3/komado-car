@@ -1,0 +1,4 @@
+private-words.txt
+.DS_Store
+__pycache__/
+.claude/

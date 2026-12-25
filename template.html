@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#163d35">
+<title>{{そのほか/ブラウザのタブと、リンクを貼ったときの題}}</title>
+<meta property="og:title" content="{{そのほか/ブラウザのタブと、リンクを貼ったときの題}}">
+{{?そのほか/リンクを貼ったときの説明}}<meta name="description" content="{{そのほか/リンクを貼ったときの説明}}">
+<meta property="og:description" content="{{そのほか/リンクを貼ったときの説明}}">{{/そのほか/リンクを貼ったときの説明}}
+<style>
+:root{color-scheme:light;--ink:#153c34;--pine:#123c33;--off:#f7f6ef;--soft:#e7eee8;--mint:#aacabd;--text:#36544e;--line:#b9c7bd;--sun:#ff794d;--g:clamp(22px,5.5vw,100px);--serif:"Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif JP",serif;--sans:"Helvetica Neue",Arial,"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",sans-serif}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,figure,dl,dd,ol{margin:0}
+body{background:var(--off);color:var(--ink);font-family:var(--sans);font-feature-settings:"palt";-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration-color:#ec6a39}
+button,input{color:inherit;font:inherit;cursor:pointer}
+button{border:none;background:none;padding:0}
+:focus-visible{outline:3px solid #ec6a39;outline-offset:4px}
+svg,img,video{display:block}img,video{width:100%;height:auto}svg{flex:none}
+[hidden]{display:none!important}
+p,li,summary{line-break:strict;overflow-wrap:anywhere}
+p{font-size:clamp(15px,1.05vw,18px);line-height:2.02;letter-spacing:.038em;color:var(--text);text-wrap:pretty}
+p+p{margin-top:1em}
+h1,h2{font-family:var(--serif);font-weight:600;text-wrap:balance;line-break:strict;letter-spacing:.025em}
+h2{font-size:clamp(29px,3.12vw,57px);line-height:1.52}
+h3{font-size:clamp(18px,1.5vw,26px);line-height:1.6;letter-spacing:.025em}
+.wrap{max-width:1760px;margin:auto;padding-inline:var(--g)}
+header nav,.brand,.navlinks,.download,.cta,.switch,.rail,.spread,.fn,.cap,.bar,.end{display:flex;align-items:center}
+header nav{height:clamp(66px,5.4vw,92px);justify-content:space-between;gap:28px}
+.brand{font:500 clamp(22px,2vw,35px)/1 var(--sans);letter-spacing:.24em;text-decoration:none}
+.navlinks{gap:clamp(19px,2.6vw,46px);margin-left:auto}
+.navlinks a,.download{font-size:13px;font-weight:500;letter-spacing:.065em;text-decoration:none}
+.navlinks a:hover,.download:hover{text-decoration:underline}
+.download{gap:9px;border-left:1px solid var(--line);padding:3px 0 3px 26px}
+.hero{display:grid;grid-template-columns:34fr 66fr;background:var(--pine);color:var(--off);max-width:2080px;margin:auto}
+.cover{padding:clamp(32px,3.6vw,75px) 1vw clamp(32px,3.7vw,78px) var(--g);display:flex;flex-direction:column;align-items:start;justify-content:center;position:relative;overflow:hidden}
+.kicker,.num,.eyebrow,.fine,.cap,.small,figcaption,.fn{font-family:var(--sans);font-size:12px;line-height:1.7;letter-spacing:.07em}
+.kicker,.num{font-weight:500;letter-spacing:.17em;display:flex;align-items:center;gap:14px}
+.kicker{color:#c3dcd1;font-size:clamp(11px,.94vw,17px);letter-spacing:.095em}
+.kicker:before,.num:before{content:"";display:block;width:26px;height:1px;background:currentColor}
+h1{font-size:clamp(27px,3.24vw,66px);line-height:1.52;margin:1em 0 .6em;letter-spacing:.02em;white-space:nowrap}
+.cover>svg{height:auto;width:83%;max-width:450px;margin-bottom:clamp(20px,3.2vw,66px);color:#91bdb0}
+.cta{font-size:clamp(13px,1vw,18px);font-weight:500;letter-spacing:.06em;gap:24px;text-decoration:none}
+.cta span{display:grid;place-items:center;min-width:40px;aspect-ratio:1;border-radius:50%;border:1px solid #9ac2b4;transition:.22s}
+.cta:hover span{background:var(--off);color:var(--pine)}
+.gallery{position:relative;background:#bbc1af;align-self:stretch;isolation:isolate;min-width:0}
+.gallery img{height:100%;object-fit:cover;aspect-ratio:16/9}
+.switch{position:absolute;bottom:clamp(15px,1.7vw,37px);right:clamp(16px,2.3vw,48px);gap:2px;padding:4px;border-radius:50px;background:#112b25eb}
+.switch button{color:#f8faf3;min-height:38px;min-width:80px;padding:6px 19px;border-radius:50px;font-size:13px;letter-spacing:.06em}
+.switch button[aria-pressed=true]{background:var(--off);color:var(--ink)}
+.gallery .fine{position:absolute;left:3.3%;bottom:6%;color:#fff;font-size:11px;text-shadow:0 1px 4px #000}
+.rail{justify-content:space-between;gap:16px;padding-block:clamp(27px,2.8vw,53px);border-bottom:1px solid var(--line)}
+.rail dt,.muted{font-size:13px;color:#526b62;letter-spacing:.06em}
+.rail dd{font-size:clamp(25px,2.45vw,43px);font-weight:400;font-variant-numeric:tabular-nums;letter-spacing:-.035em;margin-top:5px}
+.rail dd small{font-size:14px;letter-spacing:.03em;margin-left:.35em}
+.rail>div{flex:1}.rail>div+div{padding-left:4vw;border-left:1px solid var(--line)}
+.rail .type{font-size:clamp(17px,1.56vw,26px);letter-spacing:.01em;line-height:1.5}
+.rail>div:first-child{flex:1.23}
+.chapter{padding-block:clamp(56px,6.7vw,116px)}
+.num{color:#3e6c60;margin-bottom:22px;font-size:12px}
+.split{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(25px,5vw,98px)}
+.story{grid-template-columns:1.35fr 1fr}
+.copy h2,.copy h3{margin-bottom:20px}
+.copy .num{margin-bottom:18px}
+.media{position:relative}
+.media video,.photo{aspect-ratio:16/9;background:#d6d9d1;object-fit:cover}
+figcaption,.cap{color:#47655b;margin-top:11px}
+.cap{justify-content:space-between;gap:15px}
+.cap a{white-space:nowrap}
+.details{margin-top:clamp(35px,5vw,92px);display:grid;grid-template-columns:1fr 1fr 1fr;gap:clamp(14px,2vw,36px)}
+.details .copy{align-self:center;padding-left:8%}
+.details p{font-size:15px}
+.extras{border-block:1px solid var(--line);margin-top:36px}
+summary{list-style:none;cursor:pointer;padding:18px 0;font-weight:500;font-size:15px;letter-spacing:.05em;display:flex;align-items:center;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"＋";font-size:20px;line-height:1}
+details[open]>summary:after{content:"−"}
+details>figure,details>p{padding-bottom:23px}
+.lab{background:#e4ede6}
+.lead{align-items:end;gap:6vw;margin-bottom:clamp(26px,3vw,48px)}
+.lead .guide p{font-size:clamp(15px,1.08vw,18px)}
+.guide p:first-child{font-weight:500;color:var(--ink)}.guide p+p{margin-top:.4em}
+.experiment{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(12px,1.6vw,28px);row-gap:14px}
+.experiment>div,.experiment>figure{min-width:0}
+.fn{font-weight:500;color:#234a40;font-size:14px;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.fn output{font-variant-numeric:tabular-nums}
+.seg{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap}
+.seg button{font-size:14px;letter-spacing:.02em;line-height:1.4;padding:10px 15px;min-height:43px;box-shadow:inset 0 0 0 1px #98b2a6;border-radius:3px;white-space:nowrap}
+.seg button[aria-pressed=true]{background:var(--ink);box-shadow:none;color:#fff}
+.seg button:hover{box-shadow:inset 0 0 0 1px var(--ink)}
+#result{display:flex;align-items:center;gap:8px;font-weight:600;font-size:15px}
+#result:before{content:"";width:10px;height:10px;background:#82978d;border-radius:50%;flex:none}
+#result[data-seen=yes]:before{background:#f45a2b}
+.controls{align-self:start;padding-top:6px}
+.ruler{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px}
+label,.ruler output{font-size:15px}
+.ruler output{font-weight:500;font-size:21px;letter-spacing:-.02em}
+.ruler input,.ruler .ticks{grid-column:1/-1}
+input[type=range]{margin:0;width:100%;height:28px;accent-color:var(--ink);cursor:ew-resize}
+.ticks{display:flex;justify-content:space-between;color:#526b62;font-size:12px;margin-top:-7px;font-variant-numeric:tabular-nums}
+.ticks span{width:20px;text-align:center}
+.eyeline{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.eyeline h3{font-size:15px;font-weight:400}
+.finding{display:grid;grid-template-columns:.9fr 1.1fr;gap:6%;align-items:center;margin-top:clamp(32px,4vw,70px);padding-top:32px;border-top:1px solid #9fb3aa}
+.finding h3{font-family:var(--serif);font-size:clamp(23px,2.3vw,40px)}
+.finding h3 b{font:400 1.5em/1.3 var(--sans);letter-spacing:-.04em}
+.finding .small{margin-top:12px;line-height:1.9}
+.notes{border-bottom:1px solid var(--line)}
+.notes p{font-size:14px;line-height:1.85}
+.detailrow{grid-column:1/-1;display:flex;gap:8px 24px;flex-wrap:wrap;margin-top:8px;align-items:center}
+.detailrow button{font-size:13px;text-decoration:underline;text-underline-offset:4px;min-height:32px}
+#enlarge{display:none}
+.market-head{display:flex;justify-content:space-between;align-items:end;gap:20px}
+.target{font-size:clamp(16px,1.9vw,36px);letter-spacing:.06em;white-space:nowrap}
+.target b{font-size:clamp(58px,7.7vw,142px);font-weight:400;line-height:1;letter-spacing:-.06em;margin:0 .14em}
+.bar{height:16px;gap:3px;margin:42px 0 22px}
+.bar i{height:100%}
+.areas{display:grid;grid-template-columns:repeat(4,1fr);gap:3vw;margin-bottom:40px}
+.areas dt{display:flex;gap:9px;align-items:center;font-size:14px;font-weight:500}
+.areas dt:before{content:"";width:12px;height:12px;background:var(--tone)}
+.areas dd{font-size:27px;margin:9px 0 12px}
+.areas dd small{font-size:15px}
+.areas p,.small{font-size:14px;line-height:1.85}
+.market-notes{border-top:1px solid var(--line);padding-top:24px;align-items:start}
+.bench{background:var(--pine);color:var(--off)}
+.bench .num,.bench p,.bench .small,.bench figcaption{color:#c4dbd1}
+.bench .split{align-items:start}
+.bench .notes,.bench .extras{border-color:#698d81}
+.bench .notes{margin-top:24px;border-top:1px solid #698d81}
+.bench .notes a{display:inline-block}
+.after{margin-top:26px}
+.steps{list-style:none;counter-reset:s;padding:0;margin:clamp(32px,4vw,64px) 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px clamp(20px,3vw,52px)}
+.steps li{counter-increment:s;border-top:1px solid #698d81;padding-top:14px;font-size:15px;line-height:1.85;color:#c4dbd1}
+.steps b{display:block;color:var(--off);font-size:17px;font-weight:600;margin-bottom:4px}
+.steps b:before{content:counter(s);margin-right:.7em;color:var(--mint)}
+.end{justify-content:space-between;gap:20px;padding-block:32px;flex-wrap:wrap}
+.end .download{border:0;padding:0}
+.end a{font-size:13px}.about{flex-basis:100%}.about+.about{margin-top:-14px}
+@media(max-width:1120px){
+ .rail>div+div{padding-left:2.4vw}.details .copy{padding-left:0}
+ .eyeline{display:grid}.seg button{padding:9px 12px}
+ .details p{font-size:14px}.navlinks{gap:16px}
+ .cover{padding-left:4vw}.cta{gap:14px}.story{gap:3vw}
+}
+@media(max-width:890px){
+ header nav{gap:16px}.navlinks a,.download{font-size:12px}.download{padding-left:16px}
+ .hero{grid-template-columns:1fr}
+ .gallery{grid-row:1}.cover{padding:26px var(--g) 30px;display:grid;grid-template-columns:1fr auto;gap:14px}
+ .cover>svg{display:none}.cover h1{margin:0;font-size:clamp(28px,4.4vw,38px);line-height:1.4}
+ .kicker{grid-column:1/-1}.cta{font-size:13px}
+ .split,.finding{grid-template-columns:1fr;gap:22px}
+ .story .media{grid-row:2}.details{grid-template-columns:1fr 1fr}.details .copy{grid-row:1;grid-column:1/-1}
+ .rail .type{font-size:15px}.rail dd{font-size:21px}.rail dd small{font-size:12px}.rail dt{font-size:12px}
+ .areas{grid-template-columns:1fr 1fr;gap:26px}.num{margin-bottom:12px}
+ .btntext{display:none}.gallery img{height:auto}
+ .market-head{display:block}.target{margin-top:25px}.bar{margin-top:28px}
+ .bench .split{gap:30px}
+}
+@media(max-width:670px){
+ header nav{gap:10px;height:60px}.navlinks{gap:14px}.navlinks a:first-child,.navlinks a:nth-child(4){display:none}
+ .brand{font-size:20px;letter-spacing:.17em}.download{padding-left:11px}
+ .gallery .fine{font-size:10px;bottom:9%;left:5%}
+ .switch{right:4%;bottom:5%;padding:2px}.switch button{font-size:12px;min-width:64px;min-height:34px;padding:4px 11px}
+ .cover{display:block;padding:22px var(--g) 26px}.cover h1{margin:14px 0 18px;font-size:clamp(26px,7.7vw,35px)}
+ .cta span{min-width:33px}.kicker{font-size:11px}
+ .rail{display:grid;grid-template-columns:1fr 1fr;gap:19px 0;padding-block:24px}
+ .rail>div+div{padding-left:0;border:none}.rail>div:first-child{grid-column:1/-1;display:flex;align-items:center;gap:15px}
+ .rail>div:first-child dd{margin:0}.rail dd{font-size:23px}.rail .type{font-size:16px}
+ .chapter{padding-block:46px}.details{gap:13px}
+ h2{font-size:clamp(24px,6.8vw,34px)}.copy h2,.copy h3{margin-bottom:15px}
+ .experiment{gap:10px 7px}.fn{font-size:12px;gap:2px;display:grid;align-content:start}
+ #result{font-size:12px;gap:5px}#result:before{width:7px;height:7px}
+ .controls{grid-column:1/-1}.eyeline{gap:8px}.seg{display:flex;gap:6px}.seg button{font-size:13px;flex:1;padding:6px}
+ .ruler{gap:6px}.detailrow{gap:0 16px}.detailrow button{font-size:12px}
+ #enlarge{display:block}
+ .experiment.large{grid-template-columns:1fr}
+ .experiment.large .fn:first-child{grid-row:1}
+ .experiment.large figure:nth-child(3){grid-row:2}
+ .experiment.large .fn{display:flex}
+ .areas{gap:18px}.steps{grid-template-columns:1fr;gap:18px}.areas p{font-size:13px}.areas dd{font-size:24px}
+ .cap,figcaption{font-size:11px}.small{font-size:13px}
+ .end{gap:14px}.end .brand{flex-basis:100%;font-size:19px}
+}
+@media(max-width:360px){.navlinks a:nth-child(3){display:none}.fn{font-size:11px}#result{font-size:11px}.seg button{font-size:12px}}
+@media print{
+ *{print-color-adjust:exact;-webkit-print-color-adjust:exact}body{background:white}
+ .navlinks,.download,.cta,.switch,.detailrow,.controls,summary,.end{display:none!important}
+ .hero,.experiment,.areas,.media,.details,.finding,figure{break-inside:avoid}.chapter{padding-block:24px}
+ .hero{grid-template-columns:34fr 66fr}.cover{display:block;padding:20px}.gallery{grid-row:auto}.cover h1{font-size:21px;margin-top:14px}
+}
+</style>
+</head>
+<body id="top">
+<header><nav class="wrap" aria-label="ページ内の移動">
+<a class="brand" href="#top">KOMADO</a>
+<div class="navlinks"><a href="#shape">{{最初の画面/ナビ|1}}</a><a href="#seat">{{最初の画面/ナビ|2}}</a><a href="#market">{{最初の画面/ナビ|3}}</a>{{?04/題}}<a href="#record">{{最初の画面/ナビ|4}}</a>{{/04/題}}</div>
+</nav></header>
+<main>
+<section class="hero" aria-label="コマドの完成想定図">
+<div class="cover">
+{{?最初の画面/小見出し}}<div class="kicker">{{最初の画面/小見出し}}</div>{{/最初の画面/小見出し}}
+<h1>{{最初の画面/見出し}}</h1>
+<svg viewBox="0 0 320 44" aria-hidden="true"><g transform="translate(211 27)"><path d="M-9-4-8-15-2-8H2L8-15 9-4V3L5 9H-5L-9 3Z" fill="#d98a4a"/><path d="M-9 0-3 1 0-2 3 1 9 0V3L5 9H-5L-9 3Z" fill="#f7f1e4"/><circle cx="-3.8" cy="-2.2" r="1.25" fill="#14231f"/><circle cx="3.8" cy="-2.2" r="1.25" fill="#14231f"/><path d="M-1.9 2.2H1.9L0 4.4Z" fill="#14231f"/></g><path d="M1 13H124C165 13 169 36 211 36C253 36 259 4 303 4H319" fill="none" stroke="currentColor" stroke-width="1.55"/></svg>
+<a class="cta" href="#seat">{{最初の画面/ボタン}}<span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7" stroke="currentColor" fill="none" stroke-width="1.6"/></svg></span></a>
+</div>
+<div class="gallery">
+<img id="front" fetchpriority="high" src="images/park.webp" alt="青磁色のコマドを斜め前から見る。後席の窓の縁が一度沈んで後輪の上に戻る。">
+<img id="back" hidden src="images/park-rear.webp" alt="コマドを斜め後ろから見る。水平な屋根、丸みを帯びた四角い尾灯。">
+{{?最初の画面/写真の札}}<span class="fine">{{最初の画面/写真の札}}</span>{{/最初の画面/写真の札}}
+<div class="switch" role="group" aria-label="完成想定図の向き">
+<button aria-pressed="true" aria-controls="front">{{最初の画面/写真の切り替え|1}}</button><button aria-pressed="false" aria-controls="back">{{最初の画面/写真の切り替え|2}}</button></div>
+</div>
+</section>
+<div class="wrap"><dl class="rail">
+{{最初の画面/寸法|spec}}
+</dl></div>
+<section class="wrap chapter" id="shape">
+<div class="split story">
+<figure class="media">
+<video controls playsinline preload="none" poster="images/B_hero.webp" aria-label="コマドの斜め前から横を通って斜め後ろまで、5秒で回り込む無音動画" src="images/komado.mp4"></video>
+<figcaption class="cap"><span>{{01/動画の説明}}</span></figcaption>
+</figure>
+<div class="copy"><div class="num">{{01/題}}</div>
+<h2>{{01/見出し}}</h2>
+{{?01/本文}}{{01/本文|p}}{{/01/本文}}</div>
+</div>
+<div class="details">
+<figure><img class="photo" loading="lazy" src="images/B_head.webp" alt="正面から見た丸い二灯と低い開口部">{{?01/写真の説明・正面}}<figcaption>{{01/写真の説明・正面}}</figcaption>{{/01/写真の説明・正面}}</figure>
+<figure><img class="photo" loading="lazy" src="images/B_detail.webp" alt="黒い角丸の枠に丸い灯りと二本の水平線">{{?01/写真の説明・接写}}<figcaption>{{01/写真の説明・接写}}</figcaption>{{/01/写真の説明・接写}}</figure>
+<div class="copy"><h3>{{01/灯り・見出し}}</h3>{{?01/灯り・本文}}{{01/灯り・本文|p}}{{/01/灯り・本文}}</div>
+</div>
+{{?01/開くと出る写真・題}}<details class="extras"><summary>{{01/開くと出る写真・題}}</summary><figure><img loading="lazy" src="images/strip.webp" alt="細い光源を右から左へ動かした三つの接写"><figcaption>{{01/開くと出る写真・説明}}</figcaption></figure></details>{{/01/開くと出る写真・題}}
+</section>
+<section class="lab" id="seat"><div class="wrap chapter">
+<div class="split lead">
+<div><div class="num">{{02/題}}</div>
+<h2>{{02/見出し}}</h2></div>
+<div class="guide">{{02/案内|p}}</div>
+</div>
+<div class="experiment">
+<div class="fn"><span>{{02/操作の文字|1}}</span><output id="sill" for="drop">{{02/操作の文字|2}}</output></div>
+<div class="fn"><span>{{02/操作の文字|3}}</span><output aria-live="polite" id="result" data-seen="yes">{{02/判定の文字|1}}</output></div>
+<figure><img class="photo" id="side" src="images/B_side.webp" alt="窓下端を150 mm下げたBの横姿"></figure>
+<figure><img class="photo" id="view" src="images/B_seat.webp" alt="後席で目の高さが1,080 mmのとき、柴犬と目が合う"></figure>
+<div class="ruler controls">
+<label for="drop">{{02/操作の文字|4}}</label><output id="amount" for="drop">150 mm</output>
+<input type="range" id="drop" min="0" max="150" value="150" step="25">
+<div class="ticks" aria-hidden="true"><span>0</span><span>25</span><span>50</span><span>75</span><span>100</span><span>125</span><span>150</span></div>
+</div>
+<div class="eyeline controls"><h3>{{02/操作の文字|5}}</h3>
+<div class="seg" role="group" aria-label="目の高さ">
+<button data-eye="1000" aria-pressed="false">1,000 mm</button>
+<button data-eye="1080" aria-pressed="true">1,080 mm</button>
+<button data-eye="1280" aria-pressed="false">1,280 mm</button></div></div>
+<div class="detailrow"><span class="fine" id="variant">{{02/案の名前|2}}</span><button id="roof" aria-pressed="false">{{02/操作の文字|6}}</button><button id="enlarge" aria-pressed="false">{{02/操作の文字|8}}</button><button id="reset">{{02/操作の文字|10}}</button></div>
+</div>
+<div class="finding">
+<h3>{{02/分かったこと・見出し|num}}</h3>
+<div>{{02/分かったこと・本文|p}}
+{{?02/分かったこと・小さい字}}<p class="small">{{02/分かったこと・小さい字}}</p>{{/02/分かったこと・小さい字}}</div>
+</div>
+{{?02/開くと出る写真1・題}}<details class="extras"><summary>{{02/開くと出る写真1・題}}</summary><figure><img loading="lazy" src="images/threshold.webp" alt="目の高さ1,080 mmでは、75 mmだと犬の耳と額だけ、100 mmと150 mmで目が合う。1,000 mmでは150 mmだけで目が合う。"><figcaption>{{02/開くと出る写真1・説明}}</figcaption></figure></details>{{/02/開くと出る写真1・題}}
+{{?02/開くと出る写真2・題}}<details class="notes"><summary>{{02/開くと出る写真2・題}}</summary><figure><img loading="lazy" src="images/sight.webp" alt="A、C、Bの横姿と同じ高さの後席からの眺め"><figcaption>{{02/開くと出る写真2・説明}}</figcaption></figure></details>{{/02/開くと出る写真2・題}}
+</div></section>
+<section class="wrap chapter" id="market">
+<div class="num">{{03/題}}</div>
+<div class="market-head"><h2>{{03/見出し}}</h2><div class="target">{{03/目標|num}}</div></div>
+<div class="bar" aria-hidden="true"><i style="flex:{{03/米国|share}};background:#194c40"></i><i style="flex:{{03/中国|share}};background:#548a78"></i><i style="flex:{{03/欧州|share}};background:#92b3a1"></i><i style="flex:{{03/日本ほか|share}};background:#d9aa76"></i></div>
+<dl class="areas">
+<div style="--tone:#194c40"><dt>米国</dt><dd>{{03/米国|amount}}</dd><p>{{03/米国|rest}}</p></div>
+<div style="--tone:#548a78"><dt>中国</dt><dd>{{03/中国|amount}}</dd><p>{{03/中国|rest}}</p></div>
+<div style="--tone:#92b3a1"><dt>欧州</dt><dd>{{03/欧州|amount}}</dd><p>{{03/欧州|rest}}</p></div>
+<div style="--tone:#d9aa76"><dt>日本ほか</dt><dd>{{03/日本ほか|amount}}</dd><p>{{03/日本ほか|rest}}</p></div>
+</dl>
+<div class="split market-notes">
+<p class="small">{{03/説明・左}}</p>
+<p class="small">{{03/説明・右}}</p></div>
+{{?03/開くと出る文・題}}<details class="extras"><summary>{{03/開くと出る文・題}}</summary>
+{{03/開くと出る文・本文|p}}
+</details>{{/03/開くと出る文・題}}
+</section>
+{{?04/題}}<section class="bench" id="record"><div class="wrap chapter">
+<div class="num">{{04/題}}</div>
+<div class="split">
+<div><h2>{{04/見出し}}</h2>
+{{?04/本文}}<div class="after">{{04/本文|p}}</div>{{/04/本文}}</div>
+<figure><img loading="lazy" src="images/forms.webp" alt="無彩色で同じ縮尺に揃えた原形。上から短い屋根のA、長い屋根のC、低い窓のB。">{{?04/写真の説明}}<figcaption>{{04/写真の説明}}</figcaption>{{/04/写真の説明}}</figure>
+</div>
+{{?04/手順}}<ol class="steps">
+{{04/手順|steps}}
+</ol>{{/04/手順}}
+{{?04/開くと出る文・題}}<details class="notes"><summary>{{04/開くと出る文・題}}</summary>
+{{04/開くと出る文・本文|p}}
+</details>{{/04/開くと出る文・題}}
+</div></section>{{/04/題}}
+{{?05/題}}<section class="wrap chapter split">
+<figure><img class="photo" loading="lazy" src="images/park-rear.webp" alt="公園のそばに停めたコマドを斜め後ろから見る。">{{?05/写真の説明}}<figcaption>{{05/写真の説明}}</figcaption>{{/05/写真の説明}}</figure>
+<div class="copy"><div class="num">{{05/題}}</div>
+<h2>{{05/見出し}}</h2>
+{{?05/本文}}{{05/本文|p}}{{/05/本文}}
+{{?05/リンク}}<p><a href="#seat">{{05/リンク}}</a></p>{{/05/リンク}}</div>
+</section>{{/05/題}}
+</main>
+<footer class="wrap"><div class="end" style="border-top:1px solid var(--line)">
+<a class="brand" href="#top">KOMADO</a>
+<a href="#top">{{そのほか/ページの下}}</a>
+{{?そのほか/断り書き}}<p class="small about">{{そのほか/断り書き}}</p>{{/そのほか/断り書き}}
+{{?そのほか/作った人の名前}}<p class="small about">{{そのほか/作った人の名前}}</p>{{/そのほか/作った人の名前}}
+</div></footer>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const rowData=[{"drop_mm":0,"sill_mm":1026,"blocked_by":{"1000":"Upper trim","1080":"Upper trim","1280":null}},{"drop_mm":25,"sill_mm":1001.01,"blocked_by":{"1000":"Upper trim","1080":"Door top","1280":null}},{"drop_mm":50,"sill_mm":976.02,"blocked_by":{"1000":"Upper trim","1080":"Door top","1280":null}},{"drop_mm":75,"sill_mm":951.03,"blocked_by":{"1000":"Upper trim","1080":"Channel","1280":null}},{"drop_mm":100,"sill_mm":926.04,"blocked_by":{"1000":"Door top","1080":null,"1280":null}},{"drop_mm":125,"sill_mm":901.05,"blocked_by":{"1000":"Channel","1080":null,"1280":null}},{"drop_mm":150,"sill_mm":876.06,"blocked_by":{"1000":null,"1080":null,"1280":null}}];
+const visual=key=>'images/'+key+'.webp';
+const heights={1000:'lowseat',1080:'seat',1280:'highseat'};
+const words={{02/操作の文字|json}};
+const verdicts={{02/判定の文字|json}};
+const parts={'Upper trim':1,'Door top':2,'Channel':3};
+const labels={{02/案の名前|json}};
+const names={A:labels[0],B:labels[1],C:labels[2],D:labels[3]};
+let eye=1080,short=false;
+const range=el('drop');
+function render(){
+ const amount=short?0:Number(range.value);
+ const code=short?'A':({0:'C',75:'D',150:'B'})[amount]||'L'+amount;
+ const row=rowData[amount/25],part=row.blocked_by[eye];
+ const verdict=verdicts[part?parts[part]:0];
+ const variant=names[code]||labels[4].replace(/\d+/,amount);
+ const setImage=(id,key,alt)=>{
+   const img=el(id);
+   if(img.dataset.key!==key){img.src=visual(key);img.dataset.key=key}
+   img.alt=alt;
+ };
+ setImage('side',code+'_side',variant+'の横姿');
+ setImage('view',code+'_'+heights[eye],variant+'。地上'+eye+' mmの目から'+verdict);
+ el('result').textContent=verdict;
+ el('result').dataset.seen=part?'no':'yes';
+ el('sill').textContent=words[1].replace(/[\d,]+/,Math.round(row.sill_mm).toLocaleString('ja-JP'));
+ el('amount').textContent=amount+' mm';
+ el('variant').textContent=variant;
+ el('roof').textContent=words[short?6:5];
+ el('roof').setAttribute('aria-pressed',String(short));
+ range.setAttribute('aria-valuetext',amount+'ミリ');
+ document.querySelectorAll('[data-eye]').forEach(btn=>btn.setAttribute('aria-pressed',String(Number(btn.dataset.eye)===eye)));
+}
+document.querySelectorAll('.switch button').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('.switch button').forEach(b=>{
+   b.setAttribute('aria-pressed',String(b===btn));
+   el(b.getAttribute('aria-controls')).hidden=b!==btn;
+ });
+}));
+document.querySelectorAll('[data-eye]').forEach(b=>b.addEventListener('click',()=>{eye=Number(b.dataset.eye);render()}));
+range.oninput=()=>{short=false;render()};
+el('reset').onclick=()=>{short=false;eye=1080;range.value=150;render()};
+el('roof').onclick=()=>{short=!short;range.value=0;render()};
+el('enlarge').onclick=()=>{
+ const expanded=document.querySelector('.experiment').classList.toggle('large');
+ el('enlarge').setAttribute('aria-pressed',String(expanded));
+ el('enlarge').textContent=words[expanded?8:7];
+ document.querySelector('.experiment').scrollIntoView({block:'start'});
+};
+render();
+const ahead=new IntersectionObserver(entries=>{
+ if(!entries.some(e=>e.isIntersecting))return;
+ ahead.disconnect();
+ for(const code of ['A','B','C','D','L25','L50','L100','L125'])
+  for(const view of ['side',...Object.values(heights)])new Image().src=visual(code+'_'+view);
+},{rootMargin:'800px'});
+ahead.observe(el('seat'));
+</script>
+</body>
+</html>
