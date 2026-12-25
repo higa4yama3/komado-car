@@ -2,6 +2,8 @@
 
 [English](README.md) ｜ [日本語](README.ja.md) ｜ Español
 
+**[Ver la página](https://higa4yama3.github.io/komado-car/)**
+
 Un concepto de crossover de cinco plazas en el que solo las ventanillas traseras bajan más. Es un sitio de una sola página donde se cambia la altura de la ventanilla y se compara lo que se ve desde el asiento trasero. La página está en japonés.
 
 Komado es un coche ficticio. El nombre significa «ventana pequeña» (小窓) en japonés. No tiene relación con ningún fabricante ni plan de ventas real.

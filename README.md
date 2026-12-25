@@ -2,6 +2,8 @@
 
 English ｜ [日本語](README.ja.md) ｜ [Español](README.es.md)
 
+**[See the page](https://higa4yama3.github.io/komado-car/)**
+
 A concept for a five-seat crossover in which only the rear side windows dip lower. This is a one-page site where you change the height of the window and compare what you can see from the back seat. The page itself is in Japanese.
 
 Komado is a fictional car. The name means "small window" (小窓) in Japanese. It has no connection with any real manufacturer or sales plan.

@@ -56,9 +56,9 @@ for f in files:
             continue
         if re.search(p, text) and name != "scripts/check.py":
             bad(name, f"{what}が入っている")
-    if f.suffix == ".webp" and any(tag in data for tag in (b"EXIF", b"XMP ")):
+    if media and any(tag in data for tag in (b"EXIF", b"XMP ", b"Exif\0", b"http://ns.adobe.com")):
         bad(name, "写真に撮影情報が残っている")
-    if f.suffix in (".png", ".jpg", ".blend"):
+    if f.suffix in (".png", ".jpg", ".blend") and name != "docs/images/og.jpg":  # og.jpg は SNS 用
         bad(name, "変換していない元の素材が入っている")
 
 # 2. 過去のコミットにも残っていないか
@@ -75,6 +75,7 @@ page = (SITE / "index.html").read_text()
 if page != build.build():
     bad("docs/index.html", "text.md と合っていない（scripts/build.py を打つ）")
 used = set(re.findall(r'(?:src|poster)="(images/[^"]+)"', page))
+used |= set(re.findall(r'content="https://[^"]+/(images/[^"]+)"', page))
 used |= {f"images/{c}_{v}.webp" for c in ("A", "B", "C", "D", "L25", "L50", "L100", "L125") for v in ("side", "seat", "lowseat", "highseat")}
 have = {str(p.relative_to(SITE)) for p in (SITE / "images").iterdir() if p.name != ".DS_Store"}
 for n in sorted(used - have):
